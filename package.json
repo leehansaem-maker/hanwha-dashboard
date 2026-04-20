@@ -1,0 +1,22 @@
+{
+  "name": "hanwha-dashboard",
+  "version": "1.0.0",
+  "description": "한화생명 전국 영업점 대시보드 + AI 챗봇",
+  "main": "api-proxy.js",
+  "scripts": {
+    "start": "node api-proxy.js",
+    "server": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "dashboard",
+    "analytics",
+    "leaflet",
+    "chartjs",
+    "claude-api"
+  ],
+  "author": "hanwha",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
